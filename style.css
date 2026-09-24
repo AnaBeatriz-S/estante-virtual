@@ -1,0 +1,88 @@
+/* Isso aqui cria nossas variáveis de cores */
+:root {
+    --cor-fundo: #F0F4F8;       /* Um cinza/azul bem clarinho e moderno */
+    --cor-primaria: #6C63FF;    /* Um roxo vibrante */
+    --cor-secundaria: #FF6584;  /* Um rosa/coral divertido */
+    --cor-texto: #333333;       /* Cinza escuro para facilitar a leitura */
+    --cor-branco: #FFFFFF;
+}
+
+/* Isso aqui é o nosso Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fonte limpa e moderna */
+}
+
+body{
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+header{
+    background-color: var(--cor-primaria);
+    color: var(--cor-branco);
+    padding: 20px;
+    text-align: center;
+}
+
+main{
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.adicionar-livro{
+    background-color: var(--cor-branco);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    margin-bottom: 40px;
+}
+
+#form-livro{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+#form-livro input{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#form-livro select{
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#form-livro button{
+    background-color: var(--cor-secundaria);
+    color: var(--cor-branco);
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#area-estante{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.livro{
+    background-color: var(--cor-branco);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    border-left: 5px solid var(--cor-primaria);
+}
