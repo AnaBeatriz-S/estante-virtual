@@ -1,17 +1,13 @@
 let meusLivros = [];
 
-// 1. Buscamos o formulário no HTML pelo ID dele
 const formulario = document.getElementById('form-livro');
 
-// 2. Colocamos o "ouvinte" para prestar atenção quando o formulário for enviado (submit)
 formulario.addEventListener('submit', function(evento) {
     
-    // 3. Isso impede a página de recarregar sozinha!
     evento.preventDefault(); 
 
     console.log("O botão foi clicado e a página não recarregou!");
     
-    // O seu desafio vai entrar aqui!
     const titulo = document.getElementById('nome-livro').value;
     const autor = document.getElementById('autor').value;
     const genero = document.getElementById('genero').value;
