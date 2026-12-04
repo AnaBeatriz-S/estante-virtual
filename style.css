@@ -1,13 +1,12 @@
-/* Isso aqui cria nossas variáveis de cores */
+
 :root {
-    --cor-fundo: #F0F4F8;       /* Um cinza/azul bem clarinho e moderno */
-    --cor-primaria: #6C63FF;    /* Um roxo vibrante */
-    --cor-secundaria: #FF6584;  /* Um rosa/coral divertido */
-    --cor-texto: #333333;       /* Cinza escuro para facilitar a leitura */
+    --cor-fundo: #F0F4F8;       
+    --cor-primaria: #6C63FF;    
+    --cor-secundaria: #FF6584;  
+    --cor-texto: #333333;       
     --cor-branco: #FFFFFF;
 }
 
-/* Isso aqui é o nosso Reset */
 * {
     margin: 0;
     padding: 0;
